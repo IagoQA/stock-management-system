@@ -393,6 +393,43 @@
         "build": {
           "build/net8.0/xunit.runner.visualstudio.props": {}
         }
+      },
+      "Inventory.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Inventory.Domain": "1.0.0",
+          "Inventory.Infrastructure": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Inventory.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Inventory.Application.dll": {}
+        }
+      },
+      "Inventory.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Inventory.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Inventory.Domain.dll": {}
+        }
+      },
+      "Inventory.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Inventory.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Inventory.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Inventory.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -903,10 +940,26 @@
         "xunit.runner.visualstudio.3.1.4.nupkg.sha512",
         "xunit.runner.visualstudio.nuspec"
       ]
+    },
+    "Inventory.Application/1.0.0": {
+      "type": "project",
+      "path": "../../src/Inventory.Application/Inventory.Application.csproj",
+      "msbuildProject": "../../src/Inventory.Application/Inventory.Application.csproj"
+    },
+    "Inventory.Domain/1.0.0": {
+      "type": "project",
+      "path": "../../src/Inventory.Domain/Inventory.Domain.csproj",
+      "msbuildProject": "../../src/Inventory.Domain/Inventory.Domain.csproj"
+    },
+    "Inventory.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../../src/Inventory.Infrastructure/Inventory.Infrastructure.csproj",
+      "msbuildProject": "../../src/Inventory.Infrastructure/Inventory.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Inventory.Application >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 17.14.1",
       "coverlet.collector >= 6.0.4",
       "xunit >= 2.9.3",
@@ -939,7 +992,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Application\\Inventory.Application.csproj": {
+              "projectPath": "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Application\\Inventory.Application.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

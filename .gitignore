@@ -1,0 +1,52 @@
+# ========================
+# .NET
+# ========================
+bin/
+obj/
+out/
+
+# ========================
+# Visual Studio
+# ========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ========================
+# Visual Studio Code
+# ========================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ========================
+# Rider
+# ========================
+.idea/
+*.sln.iml
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Environment / Secrets
+# ========================
+appsettings.Development.json
+appsettings.Production.json
+.env
+
+# ========================
+# Test results
+# ========================
+TestResults/
+coverage/

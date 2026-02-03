@@ -1,11 +1,49 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "Inventory.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Inventory.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Inventory.Domain.dll": {}
+        }
+      },
+      "Inventory.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Inventory.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Inventory.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Inventory.Infrastructure.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Inventory.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Inventory.Domain/Inventory.Domain.csproj",
+      "msbuildProject": "../Inventory.Domain/Inventory.Domain.csproj"
+    },
+    "Inventory.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../Inventory.Infrastructure/Inventory.Infrastructure.csproj",
+      "msbuildProject": "../Inventory.Infrastructure/Inventory.Infrastructure.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "Inventory.Domain >= 1.0.0",
+      "Inventory.Infrastructure >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\calde\\.nuget\\packages\\": {}
@@ -33,7 +71,14 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
+              "projectPath": "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Domain\\Inventory.Domain.csproj"
+            },
+            "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\calde\\Documents\\Projects\\stock-management-system\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
